@@ -1,0 +1,13 @@
+# DESCRIPTION: Verilator output: Timestamp data for --skip-identical.  Delete at will.
+C "rom.v --exe testbenchROM.cpp --cc"
+S   7892640   302814  1676697913   854211607  1598506306           0 "/usr/bin/verilator_bin"
+T      5437   823510  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom.cpp"
+T      2693   823508  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom.h"
+T      1759   823512  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom.mk"
+T      2109   823509  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom__Slow.cpp"
+T       529   823505  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom__Syms.cpp"
+T       773   823507  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom__Syms.h"
+T       215   823513  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom__ver.d"
+T         0        0  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom__verFiles.dat"
+T      1538   823511  1676905963     6078660  1676905963     6078660 "obj_dir/Vrom_classes.mk"
+S       793   823493  1676905810   550439936  1676905810   550439936 "rom.v"

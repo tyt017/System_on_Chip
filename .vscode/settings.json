@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "soc_reg.h": "c",
+        "cstdint": "cpp"
+    }
+}
